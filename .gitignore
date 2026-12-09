@@ -1,3 +1,24 @@
-/.DS_Store
-/.venv
-/data
+# Python environments & caches
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local SQL Server Docker binary database & log files (NEVER commit)
+*.mdf
+*.ldf
+*.ndf
+Entropy.bin
+
+# Derived / intermediate exports generated locally
+data/*_utf16.csv
+data/*_bom.csv
+data/bc_wait_times_final.csv
+data/*.xlsx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
